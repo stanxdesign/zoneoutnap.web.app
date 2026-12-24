@@ -70,7 +70,7 @@
     ├── android-chrome-192x192.png
     ├── android-chrome-512x512.png
     └── plan/                    # 內部企劃頁面（noindex）
-        ├── shooting.html        # 2027 廣告素材拍攝執行企劃書
+        ├── shooting.html        # 2027 行銷活動總覽大表手機版（討論用）
         ├── css/
         ├── js/
         └── images/
@@ -114,7 +114,7 @@
 
 | 網址 | 檔案 | 用途 |
 | ---- | ---- | ---- |
-| /plan/shooting.html | public/plan/shooting.html | 2027 廣告素材拍攝執行企劃書（攝影師與助手版） |
+| /plan/shooting.html | public/plan/shooting.html | 2027 行銷活動總覽大表手機版（討論用，確認後刪除） |
 
 ## 第三方服務與外部依賴
 
