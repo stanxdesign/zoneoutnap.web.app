@@ -1401,9 +1401,11 @@
 			}, { signal })
 		}
 
-		window.addEventListener('pagehide', () => {
+		// 頁面進入 bfcache（persisted）時保留監聽，按「上一頁」還原後 toolbar 才能繼續運作
+		window.addEventListener('pagehide', (event) => {
+			if (event.persisted) return
 			controller.abort()
-		}, { once: true })
+		})
 
 		render()
 	</script>
