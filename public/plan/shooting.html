@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex, nofollow">
+	<title>享發呆 2027 廣告素材拍攝執行企劃書</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--color-ink: #3b2a20;
+			--color-brown: #6d4f3d;
+			--color-brown-light: #9d7c66;
+			--color-oat: #e7dfd9;
+			--color-oat-soft: #f6f1ec;
+			--color-white: #fff;
+			--color-green: #2c9b9d;
+			--color-green-soft: #e6f4f4;
+			--color-coral: #f26b63;
+			--color-coral-soft: #fff2f1;
+			--color-line: #d4c6b8;
+			--space-xs: 6px;
+			--space-sm: 10px;
+			--space-md: 16px;
+			--space-lg: 24px;
+			--radius-sm: 6px;
+			--radius-md: 12px;
+			--radius-pill: 999px;
+			--fs-xs: 12px;
+			--fs-sm: 13px;
+			--fs-body: 14px;
+			--fs-md: 16px;
+			--fs-lg: 19px;
+			--fs-xl: 24px;
+			--shadow-card: 0 2px 10px rgba(59, 42, 32, .06);
+		}
+
+		* {box-sizing: border-box;}
+
+		html, body {
+			margin: 0;
+			padding: 0;
+			background: var(--color-oat);
+			color: var(--color-ink);
+			font: 400 var(--fs-body)/1.6 'Noto Sans TC', sans-serif;
+			-webkit-print-color-adjust: exact;
+			print-color-adjust: exact;
+		}
+
+		/* ===== Toolbar ===== */
+		.toolbar {
+			position: sticky;
+			top: 0;
+			z-index: 20;
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			justify-content: space-between;
+			gap: var(--space-xs);
+			padding: var(--space-sm) var(--space-md);
+			background: rgba(255, 255, 255, .95);
+			border-bottom: 1px solid var(--color-line);
+			backdrop-filter: blur(8px);
+		}
+
+		.toolbar__filters, .toolbar__actions {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: 6px;
+		}
+
+		.toolbar__btn {
+			padding: 6px 12px;
+			border: 1px solid var(--color-line);
+			border-radius: var(--radius-pill);
+			background: var(--color-white);
+			color: var(--color-brown);
+			font: 500 var(--fs-xs)/1.2 'Noto Sans TC', sans-serif;
+			cursor: pointer;
+			transition: background .15s, color .15s, border-color .15s;
+		}
+
+		.toolbar__btn.is-active {
+			border-color: var(--color-brown);
+			background: var(--color-brown);
+			color: var(--color-white);
+		}
+
+		.toolbar__btn--primary {
+			border-color: var(--color-coral);
+			background: var(--color-coral);
+			color: var(--color-white);
+			font-weight: 700;
+		}
+
+		.toolbar__btn--ghost {
+			border-color: transparent;
+			background: transparent;
+			color: var(--color-brown-light);
+		}
+
+		.toolbar__progress {
+			font-size: var(--fs-xs);
+			font-weight: 700;
+			color: var(--color-green);
+			margin-right: 4px;
+		}
+
+		/* ===== Layout ===== */
+		.sheet {
+			max-width: 820px;
+			margin: 0 auto;
+			padding: var(--space-md);
+		}
+
+		/* ===== Header ===== */
+		.hero {
+			position: relative;
+			padding: var(--space-lg) var(--space-md);
+			border: 1px solid var(--color-line);
+			border-radius: var(--radius-md);
+			background: var(--color-white);
+			box-shadow: var(--shadow-card);
+		}
+
+		.hero__top {
+			display: flex;
+			align-items: center;
+			gap: var(--space-sm);
+			padding-bottom: var(--space-md);
+			border-bottom: 2px solid var(--color-brown);
+		}
+
+		.hero__stamp {
+			flex: 0 0 44px;
+			width: 44px;
+			height: 44px;
+			border-radius: 50%;
+			background: var(--color-coral);
+			color: var(--color-white);
+			display: grid;
+			place-items: center;
+			font: 900 22px/1 'Noto Serif TC', serif;
+			box-shadow: 0 0 0 2px var(--color-white), 0 0 0 3.5px var(--color-coral);
+		}
+
+		.hero__brand-name {
+			font: 900 var(--fs-xl)/1.1 'Noto Serif TC', serif;
+			color: var(--color-brown);
+			letter-spacing: .06em;
+		}
+
+		.hero__brand-en {
+			font: italic 500 var(--fs-sm)/1.2 'Cormorant Infant', serif;
+			color: var(--color-brown-light);
+			letter-spacing: .08em;
+		}
+
+		.hero__title {
+			margin: var(--space-md) 0 var(--space-xs);
+			font: 700 var(--fs-lg)/1.35 'Noto Serif TC', serif;
+			color: var(--color-brown);
+		}
+
+		.hero__subtitle {
+			margin: 0 0 var(--space-md);
+			font-size: var(--fs-sm);
+			color: var(--color-brown-light);
+		}
+
+		.meta-grid {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 8px;
+			padding: var(--space-sm) var(--space-md);
+			border-radius: var(--radius-sm);
+			background: var(--color-oat-soft);
+			font-size: var(--fs-sm);
+		}
+
+		.meta-grid__item strong {color: var(--color-brown);}
+
+		/* ===== Section ===== */
+		.section {
+			margin-top: var(--space-lg);
+			padding: var(--space-md);
+			border: 1px solid var(--color-line);
+			border-radius: var(--radius-md);
+			background: var(--color-white);
+			box-shadow: var(--shadow-card);
+		}
+
+		.section__head {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: baseline;
+			justify-content: space-between;
+			gap: var(--space-xs);
+			margin: 0 0 var(--space-md);
+			padding-bottom: var(--space-xs);
+			border-bottom: 1.5px solid var(--color-oat);
+		}
+
+		.section__title {
+			margin: 0;
+			font: 700 var(--fs-lg)/1.3 'Noto Serif TC', serif;
+			color: var(--color-brown);
+		}
+
+		.section__note {
+			font-size: var(--fs-xs);
+			color: var(--color-brown-light);
+		}
+
+		.subhead {
+			margin: var(--space-md) 0 var(--space-sm);
+			font: 700 var(--fs-md)/1.3 'Noto Serif TC', serif;
+			color: var(--color-brown);
+			display: flex;
+			align-items: center;
+			gap: 8px;
+		}
+
+		/* ===== Badges ===== */
+		.badge {
+			display: inline-block;
+			padding: 2px 8px;
+			border-radius: var(--radius-pill);
+			font-size: 11px;
+			font-weight: 700;
+			line-height: 1.4;
+			white-space: nowrap;
+		}
+
+		.badge--main {
+			background: var(--color-coral);
+			color: var(--color-white);
+		}
+
+		.badge--optional {
+			border: 1px solid var(--color-brown-light);
+			background: var(--color-white);
+			color: var(--color-brown);
+		}
+
+		.badge--style-a {
+			background: var(--color-oat);
+			color: var(--color-brown);
+		}
+
+		.badge--style-b {
+			background: var(--color-green-soft);
+			color: var(--color-green);
+		}
+
+		.badge--campaign {
+			background: var(--color-coral-soft);
+			color: var(--color-coral);
+		}
+
+		.badge--organic {
+			background: #eee9e4;
+			color: #6b5e54;
+		}
+
+		/* ===== Callout & Rule Cards ===== */
+		.rules-grid {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: var(--space-sm);
+		}
+
+		.rule-box {
+			padding: var(--space-sm) var(--space-md);
+			border-left: 4px solid var(--color-green);
+			border-radius: var(--radius-sm);
+			background: var(--color-oat-soft);
+			font-size: var(--fs-sm);
+		}
+
+		.rule-box--warn {
+			border-left-color: var(--color-coral);
+			background: var(--color-coral-soft);
+		}
+
+		.rule-box__title {
+			margin: 0 0 4px;
+			font: 700 var(--fs-body)/1.3 'Noto Serif TC', serif;
+			color: var(--color-brown);
+		}
+
+		.rule-box--warn .rule-box__title {color: var(--color-coral);}
+
+		.rule-box ul {
+			margin: 0;
+			padding-left: 18px;
+		}
+
+		.rule-box li {margin: 2px 0;}
+
+		/* ===== Diagrams ===== */
+		.diagram-box {
+			margin-top: var(--space-md);
+			padding: var(--space-md);
+			border: 1px dashed var(--color-line);
+			border-radius: var(--radius-sm);
+			background: #fcfaf8;
+		}
+
+		.diagram-box__caption {
+			margin: 0 0 var(--space-sm);
+			font-size: var(--fs-xs);
+			font-weight: 700;
+			color: var(--color-brown);
+			text-align: center;
+		}
+
+		.diagram-svg {
+			display: block;
+			width: 100%;
+			max-width: 520px;
+			height: auto;
+			margin: 0 auto;
+		}
+
+		.storyboard-grid {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: var(--space-sm);
+			margin-top: var(--space-md);
+		}
+
+		.storyboard-card {
+			padding: var(--space-sm);
+			border: 1px solid var(--color-line);
+			border-radius: var(--radius-sm);
+			background: #fcfaf8;
+		}
+
+		.storyboard-card__title {
+			margin: 0 0 6px;
+			font-size: var(--fs-xs);
+			font-weight: 700;
+			color: var(--color-brown);
+			text-align: center;
+		}
+
+		/* ===== Roles & Schedule ===== */
+		.info-list {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 8px;
+		}
+
+		.info-row {
+			padding: var(--space-sm);
+			border: 1px solid var(--color-oat);
+			border-radius: var(--radius-sm);
+			background: var(--color-oat-soft);
+			font-size: var(--fs-sm);
+		}
+
+		.info-row__label {
+			display: inline-block;
+			margin-bottom: 2px;
+			font-weight: 700;
+			color: var(--color-brown);
+		}
+
+		.checklist {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 8px;
+			margin: 0;
+			padding: 0;
+			list-style: none;
+		}
+
+		.checklist__item {
+			display: flex;
+			align-items: flex-start;
+			gap: 8px;
+			padding: 8px 10px;
+			border: 1px solid var(--color-oat);
+			border-radius: var(--radius-sm);
+			background: var(--color-white);
+			font-size: var(--fs-sm);
+		}
+
+		.checklist__item.is-done {
+			background: var(--color-oat-soft);
+			color: var(--color-brown-light);
+			text-decoration: line-through;
+		}
+
+		.checklist__input {
+			flex: 0 0 18px;
+			width: 18px;
+			height: 18px;
+			margin: 2px 0 0;
+			accent-color: var(--color-green);
+			cursor: pointer;
+		}
+
+		.checklist__label {
+			flex: 1;
+			cursor: pointer;
+		}
+
+		.timeline {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 8px;
+		}
+
+		.timeline__row {
+			display: grid;
+			grid-template-columns: 82px 1fr;
+			gap: var(--space-sm);
+			padding: var(--space-sm);
+			border-left: 3px solid var(--color-brown-light);
+			border-radius: var(--radius-sm);
+			background: var(--color-oat-soft);
+			font-size: var(--fs-sm);
+		}
+
+		.timeline__time {
+			font-weight: 700;
+			color: var(--color-brown);
+		}
+
+		/* ===== Shot Cards ===== */
+		.shot-list {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: var(--space-sm);
+		}
+
+		.shot-list--spaced {margin-top: 14px;}
+
+		.shot-card {
+			padding: var(--space-sm) var(--space-md);
+			border: 1px solid var(--color-line);
+			border-left: 4px solid var(--color-coral);
+			border-radius: var(--radius-sm);
+			background: var(--color-white);
+			transition: opacity .15s, background .15s;
+		}
+
+		.shot-card--optional {border-left-color: var(--color-brown-light);}
+
+		.shot-card.is-done {
+			background: var(--color-oat-soft);
+			opacity: .72;
+		}
+
+		.shot-card.is-hidden {display: none;}
+
+		.shot-card__head {
+			display: flex;
+			align-items: flex-start;
+			justify-content: space-between;
+			gap: 8px;
+			margin-bottom: 6px;
+		}
+
+		.shot-card__check {
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			cursor: pointer;
+		}
+
+		.shot-card__code {
+			display: inline-block;
+			min-width: 30px;
+			padding: 2px 6px;
+			border-radius: 4px;
+			background: var(--color-brown);
+			color: var(--color-white);
+			font-size: var(--fs-xs);
+			font-weight: 700;
+			text-align: center;
+		}
+
+		.shot-card--optional .shot-card__code {background: var(--color-brown-light);}
+
+		.shot-card__name {
+			font: 700 var(--fs-md)/1.3 'Noto Serif TC', serif;
+			color: var(--color-ink);
+		}
+
+		.shot-card__badges {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 4px;
+			justify-content: flex-end;
+		}
+
+		.shot-card__meta {
+			margin: 0 0 6px;
+			font-size: var(--fs-xs);
+			color: var(--color-brown-light);
+			font-weight: 500;
+		}
+
+		.shot-card__desc {
+			margin: 0 0 6px;
+			font-size: var(--fs-sm);
+		}
+
+		.shot-card__foot {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 4px;
+			padding-top: 6px;
+			border-top: 1px dashed var(--color-oat);
+			font-size: var(--fs-xs);
+			color: var(--color-brown);
+		}
+
+		.shot-card__foot strong {color: var(--color-ink);}
+
+		/* ===== Video Rhythm ===== */
+		.rhythm {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 8px;
+			margin-bottom: var(--space-md);
+		}
+
+		.rhythm__step {
+			padding: var(--space-sm);
+			border: 1px solid var(--color-green);
+			border-radius: var(--radius-sm);
+			background: var(--color-green-soft);
+			font-size: var(--fs-xs);
+		}
+
+		.rhythm__time {
+			display: block;
+			margin-bottom: 2px;
+			font-weight: 700;
+			color: var(--color-green);
+		}
+
+		/* ===== Delivery Tree ===== */
+		.code-block {
+			margin: 0;
+			padding: var(--space-md);
+			border-radius: var(--radius-sm);
+			background: #2f241d;
+			color: #f4efea;
+			font: 400 12px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace;
+			overflow-x: auto;
+		}
+
+		/* ===== Footer ===== */
+		.footer {
+			margin-top: var(--space-lg);
+			padding: var(--space-md) 0 var(--space-lg);
+			border-top: 1px solid var(--color-line);
+			text-align: center;
+			font-size: var(--fs-xs);
+			color: var(--color-brown-light);
+		}
+
+		.footer__slogan {
+			margin-bottom: 4px;
+			font: 700 var(--fs-body)/1.3 'Noto Serif TC', serif;
+			color: var(--color-brown);
+		}
+
+		/* ===== Desktop Breakpoint ===== */
+		@media (min-width: 640px) {
+			.meta-grid {grid-template-columns: 1fr 1fr;}
+			.rules-grid {grid-template-columns: 1fr 1fr;}
+			.storyboard-grid {grid-template-columns: 1fr 1fr;}
+			.rhythm {grid-template-columns: repeat(3, 1fr);}
+			.info-list {grid-template-columns: 1fr 1fr;}
+		}
+
+		/* ===== Print Styles (A4) ===== */
+		@page {
+			size: A4;
+			margin: 10mm 11mm;
+		}
+
+		@media print {
+			html, body {
+				background: var(--color-white);
+				font-size: 9.2pt;
+				line-height: 1.45;
+			}
+
+			.no-print {display: none;}
+
+			.sheet {
+				max-width: none;
+				padding: 0;
+			}
+
+			.hero, .section {
+				margin-top: 4mm;
+				padding: 4mm 5mm;
+				border: .6pt solid var(--color-line);
+				box-shadow: none;
+			}
+
+			.hero {margin-top: 0;}
+
+			.section__head {margin-bottom: 3mm;}
+
+			.meta-grid {grid-template-columns: 1fr 1fr;}
+			.rules-grid {grid-template-columns: 1fr 1fr;}
+			.storyboard-grid {grid-template-columns: 1fr 1fr;}
+			.rhythm {grid-template-columns: repeat(3, 1fr);}
+			.info-list {grid-template-columns: 1fr 1fr;}
+
+			.shot-card, .storyboard-card, .timeline__row, .info-row, .rule-box, .diagram-box {
+				break-inside: avoid;
+				page-break-inside: avoid;
+			}
+
+			.shot-card.is-hidden {display: block;}
+			.shot-card.is-done {opacity: 1;}
+
+			.code-block {
+				background: var(--color-oat-soft);
+				color: var(--color-ink);
+				border: .6pt solid var(--color-line);
+				font-size: 8.2pt;
+			}
+		}
+	</style>
+</head>
+<body>
+	<nav class="toolbar no-print" aria-label="拍攝清單操作列" data-toolbar>
+		<div class="toolbar__filters" role="group" aria-label="篩選拍攝項目">
+			<button type="button" class="toolbar__btn is-active" data-filter="all">全部項目</button>
+			<button type="button" class="toolbar__btn" data-filter="main">主要必拍</button>
+			<button type="button" class="toolbar__btn" data-filter="optional">選用補拍</button>
+		</div>
+		<div class="toolbar__actions">
+			<span class="toolbar__progress" id="progressText">進度 0 / 23</span>
+			<button type="button" class="toolbar__btn toolbar__btn--ghost" id="resetBtn">重設勾選</button>
+			<button type="button" class="toolbar__btn toolbar__btn--primary" id="printBtn">列印 / 存 PDF</button>
+		</div>
+	</nav>
+
+	<main class="sheet">
+		<header class="hero">
+			<div class="hero__top">
+				<div class="hero__stamp" aria-hidden="true">爽</div>
+				<div>
+					<div class="hero__brand-name">享發呆</div>
+					<div class="hero__brand-en">Zone Out &amp; Nap · 2027 Production Call Sheet</div>
+				</div>
+			</div>
+			<h1 class="hero__title">2027 廣告素材拍攝執行企劃書（攝影師與助手版）</h1>
+			<p class="hero__subtitle">以 Google Ads 最高成效廣告（雙風格抽換）為核心，同步產出 Google 商家與 IG Reels 素材</p>
+			<div class="meta-grid">
+				<div class="meta-grid__item"><strong>拍攝地點：</strong>台中市南區信義南街 81 巷 11 號 1 樓（鄰近國資圖）</div>
+				<div class="meta-grid__item"><strong>聯絡窗口：</strong>店長 Stanley ／ ECHO 老師（0983-543-110）</div>
+				<div class="meta-grid__item"><strong>拍攝日期：</strong>[待確認]　<strong>集合時間：</strong>[待確認]（建議傍晚前後）</div>
+				<div class="meta-grid__item"><strong>預計時長：</strong>主要必拍 90 分鐘 ＋ 選用彈性 25~50 分鐘</div>
+			</div>
+		</header>
+
+		<section class="section" aria-labelledby="sec-rules">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-rules">一、視覺基調與廣告合規紅線</h2>
+				<span class="section__note">全組開拍前確認</span>
+			</div>
+			<div class="rules-grid">
+				<div class="rule-box">
+					<h3 class="rule-box__title">光影與構圖標準</h3>
+					<ul>
+						<li>全程維持 <strong>3000K~3500K 暖黃光</strong>，關閉所有冷白日光燈。</li>
+						<li>以暖燕麥奶油（#E7DFD9）、純白、大地棕為基底。</li>
+						<li><strong>不拍雜亂瓶罐與工具陳列</strong>，每張畫面只留一個明確焦點。</li>
+						<li>動態採 <strong>9:16（1080x1920、60fps）</strong>並收乾淨現場 ASMR 原音。</li>
+					</ul>
+				</div>
+				<div class="rule-box rule-box--warn">
+					<h3 class="rule-box__title">Google Ads 政策紅線</h3>
+					<ul>
+						<li><strong>純淨無字</strong>：原圖嚴禁拍入價目表、促銷字卡或 LINE QR Code。</li>
+						<li><strong>禁止醫療感</strong>：嚴禁特寫耳道內部、耳垢或具醫療器械感畫面。</li>
+						<li><strong>80% 安全區</strong>：四邊預留 15%~20% 留白，供一圖裁切三比例。</li>
+						<li>靜態輸出 sRGB、JPG/PNG、單檔上限 5 MB。</li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="diagram-box">
+				<p class="diagram-box__caption">一圖多裁構圖安全區示意（主體務必集中於中央綠色虛線框內）</p>
+				<svg class="diagram-svg" viewBox="0 0 520 260" role="img" aria-label="1.91比1、1比1與4比5共用80%構圖安全區示意圖">
+					<rect x="20" y="16" width="480" height="228" rx="8" fill="#f6f1ec" stroke="#9d7c66" stroke-width="2"/>
+					<text x="34" y="38" fill="#6d4f3d" font-size="12" font-weight="700">原圖拍攝邊界（橫拍 3:2 / 4:3）</text>
+					<rect x="36" y="48" width="448" height="164" rx="4" fill="rgba(242,107,99,.08)" stroke="#f26b63" stroke-width="1.5" stroke-dasharray="6 4"/>
+					<text x="48" y="66" fill="#f26b63" font-size="11" font-weight="700">1.91:1 橫圖裁切區（1200x628）</text>
+					<rect x="178" y="26" width="164" height="208" rx="4" fill="rgba(109,79,61,.06)" stroke="#6d4f3d" stroke-width="1.5" stroke-dasharray="4 3"/>
+					<text x="260" y="226" text-anchor="middle" fill="#6d4f3d" font-size="11" font-weight="700">4:5 直圖裁切區（960x1200）</text>
+					<rect x="192" y="62" width="136" height="136" rx="6" fill="rgba(44,155,157,.14)" stroke="#2c9b9d" stroke-width="2.2"/>
+					<text x="260" y="124" text-anchor="middle" fill="#2c9b9d" font-size="13" font-weight="700">80% 核心安全區</text>
+					<text x="260" y="144" text-anchor="middle" fill="#3b2a20" font-size="11">人臉 / 雙手 / 美容床主體</text>
+					<text x="260" y="162" text-anchor="middle" fill="#2c9b9d" font-size="10">同時符合 1:1（1200x1200）</text>
+				</svg>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="sec-team">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-team">二、團隊分工與助手檢核清單</h2>
+				<span class="section__note">手機可直接勾選</span>
+			</div>
+
+			<div class="info-list">
+				<div class="info-row">
+					<span class="info-row__label">攝影師</span>
+					<div>控管 3200K 暖光色溫與 80% 安全區；依序拍完 S1~S7、V1~V4 與選用項目；確認 ASMR 收音乾淨無破音。</div>
+				</div>
+				<div class="info-row">
+					<span class="info-row__label">攝影助手 / 場務</span>
+					<div>開拍前清場（電線、雜物、非品牌瓶罐）、整燙床單、點香氛蠟燭、預熱毛巾、控場靜音收音並勾選進度。</div>
+				</div>
+				<div class="info-row">
+					<span class="info-row__label">ECHO 老師</span>
+					<div>入鏡操作雙手與側臉（手部整潔、無過長美甲），穿素色簡約服裝，放慢動作至平時 70% 節奏。</div>
+				</div>
+				<div class="info-row">
+					<span class="info-row__label">女性模特兒（1 位）</span>
+					<div><strong>素顏到場</strong>，穿米白、燕麥或淺灰寬鬆上衣（避開高領）；全場最後一段（P5/V5）才由老師上妝。</div>
+				</div>
+			</div>
+
+			<h3 class="subhead">助手器材與現場道具檢核</h3>
+			<ul class="checklist" id="prepList">
+				<li class="checklist__item" data-check-item>
+					<input class="checklist__input" type="checkbox" id="prep-1" data-check-id="prep-1">
+					<label class="checklist__label" for="prep-1"><strong>拍攝器材：</strong>相機／手機、落地腳架、俯拍架、3200K 暖光補光燈、近距離 ASMR 收音麥克風</label>
+				</li>
+				<li class="checklist__item" data-check-item>
+					<input class="checklist__input" type="checkbox" id="prep-2" data-check-id="prep-2">
+					<label class="checklist__label" for="prep-2"><strong>環境布品：</strong>整燙平整床單與毛巾捲、溫熱毛巾（預熱備用）、香氛蠟燭＋打火機、暖光小燈</label>
+				</li>
+				<li class="checklist__item" data-check-item>
+					<input class="checklist__input" type="checkbox" id="prep-3" data-check-id="prep-3">
+					<label class="checklist__label" for="prep-3"><strong>主打服務道具：</strong>采耳羽毛（鵝毛／孔雀毛）、耳內視鏡、耳燭、紓筋棒、面膜、頭浴設備與細緻泡泡</label>
+				</li>
+				<li class="checklist__item" data-check-item>
+					<input class="checklist__input" type="checkbox" id="prep-4" data-check-id="prep-4">
+					<label class="checklist__label" for="prep-4"><strong>選用道具：</strong>溫茶與招待小糖果（P4）、彩妝刷具與完妝外套小包（P5/V5）、通勤包與手機（V1）</label>
+				</li>
+				<li class="checklist__item" data-check-item>
+					<input class="checklist__input" type="checkbox" id="prep-5" data-check-id="prep-5">
+					<label class="checklist__label" for="prep-5"><strong>肖像與後製確認：</strong>已以 LINE 文字確認模特兒肖像授權；另備 1200x1200 暖燕麥底色品牌 Logo</label>
+				</li>
+			</ul>
+		</section>
+
+		<section class="section" aria-labelledby="sec-schedule">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-schedule">三、現場執行時刻表</h2>
+				<span class="section__note">依動線排序，免重複換景</span>
+			</div>
+			<div class="timeline">
+				<div class="timeline__row">
+					<div class="timeline__time">00~15 分</div>
+					<div><strong>門面與空間空景：</strong>S1、S2、S3、V1（助手提前點蠟燭、拉平床單、清走雜物與電線）</div>
+				</div>
+				<div class="timeline__row">
+					<div class="timeline__time">15~45 分</div>
+					<div><strong>美容床素顏主力：</strong>S4、S5、S7、V2、V4（錄 V2 時全室靜音收耳燭與羽毛原音）</div>
+				</div>
+				<div class="timeline__row">
+					<div class="timeline__time">45~65 分</div>
+					<div><strong>頭浴區素顏主力：</strong>S6、V3（助手先調好溫水流速，架設近距離麥克風收水流聲）</div>
+				</div>
+				<div class="timeline__row">
+					<div class="timeline__time">65~90 分</div>
+					<div><strong>【選用】素顏主打深化：</strong>依序補拍 P1、P2、P3（吹乾頭髮）、P4、P7</div>
+				</div>
+				<div class="timeline__row">
+					<div class="timeline__time">加時 25 分</div>
+					<div><strong>【選用】完妝壓軸：</strong>ECHO 老師幫模特兒完妝，收尾拍攝 P5、V5</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="sec-main">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-main">四、主要拍攝素材分鏡表（廣告上線必備）</h2>
+				<span class="section__note">7 張靜態 ＋ 4 段動態</span>
+			</div>
+
+			<h3 class="subhead"><span class="badge badge--main">主要必拍</span> 靜態常態素材（S1~S7）</h3>
+
+			<div class="storyboard-grid">
+				<div class="storyboard-card">
+					<p class="storyboard-card__title">S2 構圖示意：單人美容床暖光全景</p>
+					<svg class="diagram-svg" viewBox="0 0 320 170" role="img" aria-label="S2單人美容床全景構圖示意">
+						<rect x="6" y="6" width="308" height="158" rx="6" fill="#f6f1ec" stroke="#cbbcae" stroke-width="1.5"/>
+						<circle cx="52" cy="44" r="18" fill="rgba(242,107,99,.22)"/>
+						<circle cx="52" cy="44" r="7" fill="#f26b63"/>
+						<line x1="52" y1="51" x2="52" y2="118" stroke="#6d4f3d" stroke-width="2"/>
+						<rect x="92" y="66" width="166" height="62" rx="8" fill="#fff" stroke="#6d4f3d" stroke-width="2"/>
+						<rect x="102" y="76" width="38" height="42" rx="4" fill="#e7dfd9" stroke="#9d7c66"/>
+						<rect x="148" y="74" width="98" height="46" rx="4" fill="#faf7f4" stroke="#cbbcae"/>
+						<rect x="270" y="92" width="22" height="28" rx="3" fill="#e7dfd9" stroke="#9d7c66"/>
+						<ellipse cx="281" cy="86" rx="3" ry="5" fill="#f26b63"/>
+						<text x="175" y="101" text-anchor="middle" fill="#6d4f3d" font-size="11" font-weight="700">平整米白單人床（置中）</text>
+						<text x="52" y="136" text-anchor="middle" fill="#9d7c66" font-size="10">暖光立燈</text>
+						<text x="281" y="136" text-anchor="middle" fill="#9d7c66" font-size="10">香氛蠟燭</text>
+					</svg>
+				</div>
+				<div class="storyboard-card">
+					<p class="storyboard-card__title">S4 構圖示意：臉部紓筋 45 度側俯拍</p>
+					<svg class="diagram-svg" viewBox="0 0 320 170" role="img" aria-label="S4臉部紓筋側俯構圖示意">
+						<rect x="6" y="6" width="308" height="158" rx="6" fill="#f6f1ec" stroke="#cbbcae" stroke-width="1.5"/>
+						<ellipse cx="164" cy="92" rx="52" ry="42" fill="#fff" stroke="#6d4f3d" stroke-width="2"/>
+						<path d="M138 86 Q146 92 154 86" fill="none" stroke="#6d4f3d" stroke-width="2" stroke-linecap="round"/>
+						<path d="M174 86 Q182 92 190 86" fill="none" stroke="#6d4f3d" stroke-width="2" stroke-linecap="round"/>
+						<path d="M154 108 Q164 114 174 108" fill="none" stroke="#9d7c66" stroke-width="1.6" stroke-linecap="round"/>
+						<line x1="92" y1="42" x2="144" y2="96" stroke="#2c9b9d" stroke-width="4" stroke-linecap="round"/>
+						<line x1="234" y1="46" x2="196" y2="94" stroke="#9d7c66" stroke-width="3" stroke-linecap="round"/>
+						<text x="92" y="34" text-anchor="middle" fill="#2c9b9d" font-size="10" font-weight="700">紓筋棒斜入鏡</text>
+						<text x="236" y="38" text-anchor="middle" fill="#6d4f3d" font-size="10">老師輔助輕扶</text>
+						<text x="164" y="150" text-anchor="middle" fill="#6d4f3d" font-size="11" font-weight="700">閉眼放鬆神態・四邊留白</text>
+					</svg>
+				</div>
+				<div class="storyboard-card">
+					<p class="storyboard-card__title">S5 構圖示意：采耳羽毛輕掃耳周特寫</p>
+					<svg class="diagram-svg" viewBox="0 0 320 170" role="img" aria-label="S5采耳羽毛輕掃耳周構圖示意">
+						<rect x="6" y="6" width="308" height="158" rx="6" fill="#f6f1ec" stroke="#cbbcae" stroke-width="1.5"/>
+						<path d="M158 34 C216 34 236 74 226 118 C218 144 188 150 156 144" fill="#fff" stroke="#6d4f3d" stroke-width="2"/>
+						<path d="M178 72 C192 66 202 78 198 96 C195 108 184 112 178 104" fill="none" stroke="#6d4f3d" stroke-width="2"/>
+						<path d="M74 114 Q124 88 176 88" fill="none" stroke="#2c9b9d" stroke-width="2.5"/>
+						<ellipse cx="146" cy="90" rx="28" ry="12" transform="rotate(-14 146 90)" fill="rgba(44,155,157,.22)" stroke="#2c9b9d" stroke-width="1.5"/>
+						<text x="108" y="68" fill="#2c9b9d" font-size="11" font-weight="700">羽毛輕掃耳周</text>
+						<text x="160" y="152" text-anchor="middle" fill="#f26b63" font-size="10" font-weight="700">不拍耳道內部・呈現柔光與酥麻感</text>
+					</svg>
+				</div>
+				<div class="storyboard-card">
+					<p class="storyboard-card__title">S6 構圖示意：頭浴溫水流過與指腹洗髮</p>
+					<svg class="diagram-svg" viewBox="0 0 320 170" role="img" aria-label="S6頭浴溫水與洗髮構圖示意">
+						<rect x="6" y="6" width="308" height="158" rx="6" fill="#f6f1ec" stroke="#cbbcae" stroke-width="1.5"/>
+						<path d="M72 44 Q160 20 248 44" fill="none" stroke="#9d7c66" stroke-width="5" stroke-linecap="round"/>
+						<line x1="126" y1="36" x2="126" y2="82" stroke="#2c9b9d" stroke-width="1.8" stroke-dasharray="4 3"/>
+						<line x1="148" y1="32" x2="148" y2="84" stroke="#2c9b9d" stroke-width="1.8" stroke-dasharray="4 3"/>
+						<line x1="172" y1="32" x2="172" y2="84" stroke="#2c9b9d" stroke-width="1.8" stroke-dasharray="4 3"/>
+						<line x1="194" y1="36" x2="194" y2="82" stroke="#2c9b9d" stroke-width="1.8" stroke-dasharray="4 3"/>
+						<ellipse cx="160" cy="108" rx="54" ry="34" fill="#fff" stroke="#6d4f3d" stroke-width="2"/>
+						<circle cx="118" cy="88" r="10" fill="#e6f4f4" stroke="#2c9b9d"/>
+						<circle cx="202" cy="88" r="10" fill="#e6f4f4" stroke="#2c9b9d"/>
+						<text x="160" y="112" text-anchor="middle" fill="#6d4f3d" font-size="11" font-weight="700">額頭溫水＋細緻泡泡</text>
+						<text x="160" y="24" text-anchor="middle" fill="#9d7c66" font-size="10">頭浴水環（斜俯拍）</text>
+					</svg>
+				</div>
+			</div>
+
+			<div class="shot-list shot-list--spaced">
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S1">
+							<span class="shot-card__code">S1</span>
+							<span class="shot-card__name">傍晚點燈靜巷門面與招牌</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-a">風格 A</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：中遠景・平視 ｜ 廣告比例：1.91:1、1:1</p>
+					<p class="shot-card__desc">巷口微微斜角拍向店面，室內透出暖黃光與玻璃窗「享發呆」招牌，呈現清幽與安全感。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>開啟室內所有暖光、移開門口雜物與雜亂機車。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 A（在地信任與路線規劃）、Google 商家首圖、IG 交通精選。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S2">
+							<span class="shot-card__code">S2</span>
+							<span class="shot-card__name">單人美容床暖光全景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-a">風格 A 主力</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：全景・平視略俯 ｜ 廣告比例：1.91:1、1:1、4:5</p>
+					<p class="shot-card__desc">拍出單人床、暖光立燈與留白空間，傳達「單人私密、無人來人往、無推銷」。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>床單拉平無摺痕、點亮香氛蠟燭、確認背景無電線。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 A 主力橫圖（I 人與高壓上班族）、Google 商家、官網／LINE 形象圖。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S3">
+							<span class="shot-card__code">S3</span>
+							<span class="shot-card__name">頭浴洗髮區暖光全景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：全景・平視 ｜ 廣告比例：1.91:1、1:1</p>
+					<p class="shot-card__desc">乾淨整潔的頭浴躺椅與洗頭區，暖光氛圍區隔傳統明亮吵雜的髮廊。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>收妥雜亂洗髮瓶罐、毛巾整齊疊放。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B（深夜洗頭／頭浴SPA 搜尋主題）、Google 商家空間照、11 月檔期。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S4">
+							<span class="shot-card__code">S4</span>
+							<span class="shot-card__name">臉部紓筋操作與閉眼放鬆</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B 主力</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：中近景・45 度側俯 ｜ 廣告比例：1:1、4:5</p>
+					<p class="shot-card__desc">ECHO 老師雙手拿紓筋棒沿模特兒眉眼臉頰滑動，模特兒閉眼完全放鬆。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>確認髮帶整齊、補光燈置於斜前方柔化陰影。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B 高時薪主力圖（臉部紓筋 $1,200）、Google 商家服務照、IG 輪播。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S5">
+							<span class="shot-card__code">S5</span>
+							<span class="shot-card__name">采耳羽毛輕掃耳周近景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B 吸睛</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：特寫・側平視 ｜ 廣告比例：1:1、4:5</p>
+					<p class="shot-card__desc">柔光下孔雀毛／鵝毛棒輕觸模特兒耳周，呈現輕柔酥麻氛圍（不拍耳道內部）。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>遞上蓬鬆乾淨的羽毛棒、控光讓羽毛邊緣有暖光輪廓。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B 高點擊入口圖（台中采耳／掏耳）、Google 商家、IG 口碑圖底圖。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S6">
+							<span class="shot-card__code">S6</span>
+							<span class="shot-card__name">頭浴溫水流過與指腹洗髮</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B 主力</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：中近景・斜俯拍 ｜ 廣告比例：1.91:1、1:1、4:5</p>
+					<p class="shot-card__desc">溫水循環水柱流過額頭、或老師指腹在細緻泡泡中輕揉頭皮，呈現清爽體感。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>確認水流穩定無噴濺、提前打好細緻泡沫。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B 體感主力圖（頭浴SPA／頭療）、6 月初夏清爽季、Google 商家。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="S7">
+							<span class="shot-card__code">S7</span>
+							<span class="shot-card__name">包套舒壓暖光中景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-a">風格 A 主力</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">景別：中景・側平視 ｜ 廣告比例：1.91:1、1:1</p>
+					<p class="shot-card__desc">模特兒蓋著溫熱毛巾或接受肩頸放鬆，傳達 90~120 分鐘完整沉靜休息感。</p>
+					<div class="shot-card__foot">
+						<div><strong>助手動作：</strong>準備微冒熱氣的平整熱毛巾、保持背景柔和虛化。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 A 高客單包套圖（仕女專案 $2,300／招牌套餐 $2,900）、3/5/10 月檔期。</div>
+					</div>
+				</article>
+			</div>
+
+			<h3 class="subhead"><span class="badge badge--main">主要必拍</span> 動態宣傳素材（V1~V4・9:16 直式・60fps）</h3>
+
+			<div class="rhythm" aria-label="9比16短片三段剪輯節奏">
+				<div class="rhythm__step">
+					<span class="rhythm__time">0~3 秒｜視覺與聲音鉤子</span>
+					推門暖光、頭浴水流或羽毛特寫，3 秒內抓住滑手機注意力。
+				</div>
+				<div class="rhythm__step">
+					<span class="rhythm__time">3~10 秒｜核心體驗節奏</span>
+					慢動作專業手法搭配乾淨現場 ASMR 原音，無須人聲口播。
+				</div>
+				<div class="rhythm__step">
+					<span class="rhythm__time">10~15 秒｜放鬆收尾留白</span>
+					閉眼安心熟睡中景，預留空間給各月字幕與 LINE 預約呼籲。
+				</div>
+			</div>
+
+			<div class="shot-list">
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V1">
+							<span class="shot-card__code">V1</span>
+							<span class="shot-card__name">推門放下煩惱</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-a">風格 A 影片</span>
+						</div>
+					</div>
+					<p class="shot-card__desc">鏡1（4秒）第一視角推門走進暖光空間 -> 鏡2（4秒）放下通勤包、手機螢幕朝下反蓋桌邊 -> 鏡3（4秒）慢搖帶到單人床。</p>
+					<div class="shot-card__foot">
+						<div><strong>收音重點：</strong>保留清脆推門聲與輕放手機聲。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 A 影片版位（PMax／YouTube Shorts）、IG Reels（2/9/11 月與 I 人切角）。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V2">
+							<span class="shot-card__code">V2</span>
+							<span class="shot-card__name">采耳與耳燭 ASMR</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B 影片</span>
+						</div>
+					</div>
+					<p class="shot-card__desc">鏡1（5秒）羽毛輕掃耳周慢動作特寫 -> 鏡2（5秒）側躺耳燭點燃暖光微動 -> 鏡3（4秒）模特兒閉眼放鬆神情。</p>
+					<div class="shot-card__foot">
+						<div><strong>收音重點：</strong>全室保持安靜，麥克風近距離收錄羽毛摩擦聲與耳燭燃燒聲。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B 影片版位、IG Reels（4/7/8 月）。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V3">
+							<span class="shot-card__code">V3</span>
+							<span class="shot-card__name">頭浴水流 ASMR</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-b">風格 B 影片</span>
+						</div>
+					</div>
+					<p class="shot-card__desc">鏡1（5秒）溫水循環流過額頭特寫 -> 鏡2（5秒）指腹在細緻泡泡中慢節奏按摩頭皮 -> 鏡3（4秒）熱毛巾覆蓋靜止 2 秒。</p>
+					<div class="shot-card__foot">
+						<div><strong>收音重點：</strong>近距離收錄平穩溫水流聲與揉搓泡泡聲。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 B 影片版位、IG Reels（6/7/11 月深夜洗頭）。</div>
+					</div>
+				</article>
+
+				<article class="shot-card" data-shot-card data-tier="main">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V4">
+							<span class="shot-card__code">V4</span>
+							<span class="shot-card__name">紓筋與蓋被休息</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--main">主要必拍</span>
+							<span class="badge badge--style-a">風格 A 影片</span>
+						</div>
+					</div>
+					<p class="shot-card__desc">鏡1（5秒）紓筋棒沿眉骨與臉頰慢速滑動 -> 鏡2（4秒）雙手輕蓋溫熱毛巾 -> 鏡3（4秒）拉遠中景，模特兒蓋被安靜熟睡。</p>
+					<div class="shot-card__foot">
+						<div><strong>燈光動作：</strong>暖光低對比，操作放慢至平時 70% 速度。</div>
+						<div><strong>應用地方：</strong>Google Ads 風格 A 影片版位、IG Reels（3/5/9/10 月）。</div>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="sec-optional">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-optional">五、次要拍攝素材（選用・時間充裕時加拍）</h2>
+				<span class="section__note">聚焦五大主打服務深化與第 14 天廣告抽換</span>
+			</div>
+
+			<div class="shot-list">
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P1">
+							<span class="shot-card__code">P1</span>
+							<span class="shot-card__name">采耳清潔：耳內視鏡安心解說</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--style-b">風格 B 抽換</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張（1.91:1、1:1）＋ 動態 1 段</p>
+					<p class="shot-card__desc">ECHO 老師持耳內視鏡向坐著的模特兒微笑說明步驟（不拍耳道內部），消除第一次采耳緊張感。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>Google Ads 風格 B 遞補圖（標題：先看耳內視鏡・步驟細心說明）、Google 商家、IG 新手 Q&amp;A。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P2">
+							<span class="shot-card__code">P2</span>
+							<span class="shot-card__name">臉部紓筋：眉眼與肩頸細節近景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--style-b">風格 B 抽換</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張（1:1、4:5）＋ 動態 1 段</p>
+					<p class="shot-card__desc">針對眉眼周圍細節紓筋、耳後與肩頸按壓近景，鎖定 3C 眼疲勞上班族。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>Google Ads 風格 B 與 S4 進行 A/B 抽換測試、Google 商家、9 月開學收心檔期。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P3">
+							<span class="shot-card__code">P3</span>
+							<span class="shot-card__name">頭浴SPA：熱敷與吹乾清爽神態</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--style-b">風格 B 抽換</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張（1:1、4:5）＋ 動態 1 段</p>
+					<p class="shot-card__desc">溫熱毛巾敷額頭／頸部，以及洗完吹乾後撥動頭髮的輕盈放鬆神態。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>Google Ads 風格 B 與 S6 輪替測試（強調洗完頭變輕）、6 月與 11 月檔期。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P4">
+							<span class="shot-card__code">P4</span>
+							<span class="shot-card__name">包套深化：手部腿背與暖心收尾</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--style-a">風格 A 抽換</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張（1.91:1、1:1）＋ 動態 1 段</p>
+					<p class="shot-card__desc">仕女專案獨有的手部或腿背放鬆中景，以及結束後暖光下遞溫茶或小糖果、起身充電的自在微笑。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>Google Ads 風格 A 遞補抽換圖、3 月婦女節、5 月母親節、10 月週年慶。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P5">
+							<span class="shot-card__code">P5</span>
+							<span class="shot-card__name">彩妝差異化：上妝／完妝微笑（壓軸拍）</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--campaign">獨立檔期群組</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張（1:1、4:5） ｜ 注意：不放常態廣告群組</p>
+					<p class="shot-card__desc">ECHO 老師持刷具上妝側拍，或完妝對鏡微笑的自然神態。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>僅於 1 月尾牙、5 月婚宴、12 月聖誕跨年另開獨立廣告群組投放，並用於 IG／LINE 封面。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V5">
+							<span class="shot-card__code">V5</span>
+							<span class="shot-card__name">完美亮相轉場短片（壓軸拍）</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--campaign">獨立檔期群組</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：動態 1 段（9:16 直式）</p>
+					<p class="shot-card__desc">素顏閉眼放鬆（遮鏡轉場）-> 完妝對鏡整理頭髮、拿起小包準備赴約。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>1 月尾牙、6 月面試、12 月派對 IG Reels 與獨立檔期廣告群組。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P6">
+							<span class="shot-card__code">P6</span>
+							<span class="shot-card__name">男性主打服務體驗（另約男模）</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--campaign">男性獨立群組</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 2 張（1:1、4:5）＋ 動態 1 段</p>
+					<p class="shot-card__desc">男性顧客自然進門、閉眼體驗采耳清潔與頭浴SPA，消除男生走進美容店的顧慮。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>8 月父親節與平日男性上班族獨立廣告群組、IG 父親節指南。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="V6">
+							<span class="shot-card__code">V6</span>
+							<span class="shot-card__name">白天門面與國資圖停車步行實景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--organic">非廣告專用</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 1 張 ＋ 動態 1 段（15 秒第一視角快轉）</p>
+					<p class="shot-card__desc">白天巷口外觀與從國資圖公有停車場走到店門口的實景路線。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>不上傳 Google Ads。專供 Google 商家、IG 交通精選與 LINE 行前路線指引。</div>
+					</div>
+				</article>
+
+				<article class="shot-card shot-card--optional" data-shot-card data-tier="optional">
+					<div class="shot-card__head">
+						<label class="shot-card__check">
+							<input class="checklist__input" type="checkbox" data-check-id="P7">
+							<span class="shot-card__code">P7</span>
+							<span class="shot-card__name">純淨文字底圖空景</span>
+						</label>
+						<div class="shot-card__badges">
+							<span class="badge badge--optional">選用</span>
+							<span class="badge badge--organic">非廣告專用</span>
+						</div>
+					</div>
+					<p class="shot-card__meta">配置：靜態 2 張（4:5、1:1）</p>
+					<p class="shot-card__desc">單一暖光蠟燭特寫、或整齊毛巾配暖色牆面，保留大面積乾淨留白。</p>
+					<div class="shot-card__foot">
+						<div><strong>應用地方：</strong>不上傳 Google Ads。專供 IG 純文字輪播頁底圖與 LINE 公告背景。</div>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="sec-delivery">
+			<div class="section__head">
+				<h2 class="section__title" id="sec-delivery">六、攝影師交片與命名規則</h2>
+				<span class="section__note">預計交片日：[待確認]</span>
+			</div>
+			<pre class="code-block">享發呆_2027廣告拍攝成片/
+├── 01_主要靜態_原圖與裁切/
+│   ├── S1_門面_191x1.jpg   (1200x628, sRGB, ≤5MB)
+│   ├── S1_門面_1x1.jpg     (1200x1200, sRGB, ≤5MB)
+│   ├── S2_美容床_4x5.jpg   (960x1200, sRGB, ≤5MB)
+│   └── ...（S1~S7 依同規則命名）
+├── 02_主要動態_9x16/
+│   ├── V1_推門放空.mp4     (1080x1920, 含乾淨現場原音)
+│   └── ...（V1~V4）
+└── 03_選用補拍/
+    └── ...（P1~P7、V5~V6 依同規則命名）</pre>
+		</section>
+
+		<footer class="footer">
+			<div class="footer__slogan">耍廢有理，壓力掰掰。享發呆 Zone Out &amp; Nap</div>
+			<div>台中市南區信義南街 81 巷 11 號 1 樓 ｜ 0983-543-110 ｜ LINE @913slxnn</div>
+		</footer>
+	</main>
+
+	<script type="module">
+		const STORAGE_KEY = 'zoneoutnap_shooting_plan_2027_v1'
+		const controller = new AbortController()
+		const { signal } = controller
+
+		const toolbarEl = document.querySelector('[data-toolbar]')
+		const filterBtns = Array.from(document.querySelectorAll('[data-filter]'))
+		const shotCards = Array.from(document.querySelectorAll('[data-shot-card]'))
+		const checkInputs = Array.from(document.querySelectorAll('[data-check-id]'))
+		const progressTextEl = document.getElementById('progressText')
+		const printBtn = document.getElementById('printBtn')
+		const resetBtn = document.getElementById('resetBtn')
+
+		const loadChecked = () => {
+			try {
+				const raw = localStorage.getItem(STORAGE_KEY)
+				if (!raw) return {}
+				const parsed = JSON.parse(raw)
+				return parsed && typeof parsed === 'object' ? parsed : {}
+			} catch {
+				return {}
+			}
+		}
+
+		const saveChecked = (checkedMap) => {
+			try {
+				localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedMap))
+			} catch {
+				// 略過私密瀏覽或儲存空間受限錯誤
+			}
+		}
+
+		const state = {
+			filter: 'all',
+			checked: loadChecked()
+		}
+
+		const render = () => {
+			filterBtns.forEach((btn) => {
+				btn.classList.toggle('is-active', btn.dataset.filter === state.filter)
+			})
+
+			shotCards.forEach((card) => {
+				const tier = card.dataset.tier
+				const visible = state.filter === 'all' || state.filter === tier
+				card.classList.toggle('is-hidden', !visible)
+			})
+
+			let doneCount = 0
+			checkInputs.forEach((input) => {
+				const id = input.dataset.checkId
+				const isDone = Boolean(state.checked[id])
+				input.checked = isDone
+				if (isDone) doneCount += 1
+
+				const container = input.closest('[data-shot-card], [data-check-item]')
+				if (container) container.classList.toggle('is-done', isDone)
+			})
+
+			if (progressTextEl) {
+				progressTextEl.textContent = `進度 ${doneCount} / ${checkInputs.length}`
+			}
+		}
+
+		if (toolbarEl) {
+			toolbarEl.addEventListener('click', (event) => {
+				const target = event.target.closest('[data-filter]')
+				if (!target) return
+				state.filter = target.dataset.filter
+				render()
+			}, { signal })
+		}
+
+		document.addEventListener('change', (event) => {
+			const input = event.target.closest('[data-check-id]')
+			if (!input) return
+			const id = input.dataset.checkId
+			state.checked[id] = input.checked
+			saveChecked(state.checked)
+			render()
+		}, { signal })
+
+		if (printBtn) {
+			printBtn.addEventListener('click', () => {
+				window.print()
+			}, { signal })
+		}
+
+		if (resetBtn) {
+			resetBtn.addEventListener('click', () => {
+				state.checked = {}
+				saveChecked(state.checked)
+				render()
+			}, { signal })
+		}
+
+		window.addEventListener('pagehide', () => {
+			controller.abort()
+		}, { once: true })
+
+		render()
+	</script>
+</body>
+</html>
