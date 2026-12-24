@@ -5,6 +5,8 @@
 ## 網站結構
 
 - 單頁靜態網站，主要內容與樣式都在 `public/index.html`，部署在 Firebase Hosting（https://zoneoutnap.web.app）。架構細節見 `README.md`。
+- 部署平台固定用 Firebase Hosting（選用原因：免費網域 `zoneoutnap.web.app` 名稱簡潔），不要建議或改成 Cloudflare 等其他平台。推送到 master 會由 GitHub Actions 自動部署上線。
+- `public/plan/` 放內部企劃頁面：每頁都要加 `<meta name="robots" content="noindex, nofollow">`，不列入 `sitemap.xml`，新增頁面時更新 `README.md` 的「內部企劃頁面」表格。首頁的正式用字與醫療療效用語規則同樣適用。
 - `public/index.html` 的 `<head>` 內有一段 JSON-LD（`application/ld+json`），包含商家資訊、服務價目（OfferCatalog）與 FAQPage。
 
 ## 文案來源
